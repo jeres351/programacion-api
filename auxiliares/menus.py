@@ -1,4 +1,3 @@
-
 OPCIONES_MENU = {
     "1": "posts",
     "2": "comments",
@@ -10,10 +9,10 @@ OPCIONES_MENU = {
 }
 
 OPCIONES_SUBMENU = {
-    "1": "GET",
-    "2": "GET_ID",
-    "3": "POST",
-    "4": "PUT",
-    "5": "DELETE",
-    "6": "volver",
+    "1": "GET - Consultar todos",
+    "2": "GET - Consultar por ID",
+    "3": "POST - Crear",
+    "4": "PUT - Actualizar",
+    "5": "DELETE - Eliminar",
+    "6": "Volver",
 }
